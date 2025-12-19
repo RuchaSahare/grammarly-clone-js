@@ -1,0 +1,152 @@
+@import url("https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&display=swap");
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: "Inter", sans-serif;
+}
+
+body {
+  min-height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  background: #f5f7fb;
+}
+
+/* Main container */
+.container {
+  background: #ffffff;
+  padding: 40px;
+  width: 100%;
+  max-width: 750px;
+  border-radius: 12px;
+  box-shadow: 0 15px 40px rgba(0, 0, 0, 0.08);
+}
+
+/* Heading */
+.container h2 {
+  text-align: center;
+  font-size: 32px;
+  color: #2b2d38;
+  margin-bottom: 10px;
+}
+
+/* Description */
+.container p {
+  text-align: center;
+  font-size: 16px;
+  color: #6b7280;
+  margin-bottom: 30px;
+  line-height: 1.6;
+}
+
+/* Textarea */
+.textarea {
+  width: 100%;
+  height: 220px;
+  padding: 16px;
+  font-size: 16px;
+  border-radius: 8px;
+  border: 1px solid #d1d5db;
+  resize: none;
+  outline: none;
+}
+
+.textarea:focus {
+  border-color: #11a683;
+  box-shadow: 0 0 0 3px rgba(17, 166, 131, 0.15);
+}
+
+/* Buttons */
+.btn-group {
+  display: flex;
+  justify-content: center;
+  gap: 20px;
+  margin: 25px 0;
+}
+
+button {
+  padding: 12px 22px;
+  font-size: 15px;
+  border: none;
+  border-radius: 6px;
+  cursor: pointer;
+  transition: all 0.3s ease;
+}
+
+button:first-child {
+  background: #e5e7eb;
+  color: #111827;
+}
+
+button:first-child:hover {
+  background: #d1d5db;
+}
+
+button:last-child {
+  background: #11a683;
+  color: #ffffff;
+}
+
+button:last-child:hover {
+  background: #0e8f72;
+}
+
+/* Counter */
+.counter-container {
+  display: flex;
+  justify-content: space-between;
+  font-size: 15px;
+  color: #374151;
+  margin-bottom: 20px;
+}
+
+.counter-container span {
+  font-weight: 600;
+}
+
+/* Suggestions */
+#suggestions {
+  margin-top: 25px;
+}
+
+.suggestion {
+  background: #f9fafb;
+  padding: 14px 16px;
+  border-left: 4px solid #11a683;
+  border-radius: 6px;
+  margin-bottom: 12px;
+  font-size: 14px;
+}
+
+.suggestion b {
+  color: #111827;
+}
+
+.no-error {
+  color: #16a34a;
+  font-weight: 600;
+  text-align: center;
+}
+
+/* Responsive */
+@media (max-width: 600px) {
+  .container {
+    padding: 25px;
+  }
+
+  .container h2 {
+    font-size: 26px;
+  }
+
+  .btn-group {
+    flex-direction: column;
+  }
+
+  .counter-container {
+    flex-direction: column;
+    gap: 8px;
+  }
+}

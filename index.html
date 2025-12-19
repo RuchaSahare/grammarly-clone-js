@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta http-equiv="X-UA-Compatible" content="IE=edge" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link rel="stylesheet" href="css/style.css" />
+    <title>Grammarly Clone</title>
+  </head>
+  <body>
+    <div class="container">
+      <h2>Grammar Check</h2>
+      <p>
+        Check your English text for grammar, spelling, and punctuation errors
+        with this Grammarly-like checker.
+      </p>
+
+      <textarea
+        id="textarea"
+        class="textarea"
+        placeholder="Start writing here..."
+        maxlength="150"
+      ></textarea>
+
+      <div class="btn-group">
+        <button onclick="copyText()">Copy Text</button>
+        <button id="checkGrammar">Check Grammar</button>
+      </div>
+
+      <div class="counter-container">
+        <p>Total characters: <span id="total-conter">0</span></p>
+        <p>Remaining characters: <span id="remaining-counter">150</span></p>
+      </div>
+
+      <div id="suggestions"></div>
+    </div>
+
+    <script src="/js/index.js"></script>
+  </body>
+</html>
